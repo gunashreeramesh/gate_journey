@@ -1,1 +1,21 @@
+# Day 1 - Number Systems Practice
 
+## Practice Done
+Solved 31 questions from standard practice material.
+
+## Topics Covered
+- Number system conversions
+- Binary arithmetic
+- Codes (BCD, Gray, Excess-3)
+
+## Key Learnings
+- Improved speed in decimal to binary conversion
+- Understood 2’s complement representation clearly
+- Identified common mistakes in base conversion
+
+## Mistakes / Weak Areas
+- Confusion in Gray to Binary conversion
+- Errors in subtraction using complements
+
+## Conclusion
+Good practice session. Need to revise Gray code and complement methods again.
